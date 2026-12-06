@@ -25,7 +25,7 @@ if prompt := st.chat_input("Ask Okay AI anything..."):
 
     with st.chat_message("assistant"):
         response = cast(Any, client.chat.completions.create(
-            model="llama-3.3-70b-versatile",
+            model="openai/gpt-oss-120b",
             messages=cast(Any, st.session_state.messages)
         ))
         reply = response.choices[0].message.content
